@@ -3,3 +3,8 @@
 /casos/terraform-oci/ /casos/infraestrutura-como-codigo/ 301
 /en/casos/bcj-pipeline/ /en/casos/shared-pipelines/ 301
 /favicon.ico /favicon.svg 301
+
+# Sem a barra final o Workers redireciona com 307, que é temporário.
+/en /en/ 301
+/casos/:caso /casos/:caso/ 301
+/en/casos/:caso /en/casos/:caso/ 301
